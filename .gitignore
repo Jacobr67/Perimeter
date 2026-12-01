@@ -1,0 +1,13 @@
+build/
+build-classes/
+pkg/
+__pycache__/
+*.py[cod]
+*.class
+*.jar
+!tools/lib/*.jar
+.idea/
+.DS_Store
+# Generated models and the packaged jar
+pkg/EdenMods/mods/perimeter/perimeter.jar
+pkg/EdenMods/mods/perimeter/data/models/

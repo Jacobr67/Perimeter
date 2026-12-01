@@ -1,0 +1,21 @@
+CREDITS AND LICENSE - Perimeter 0.6.2 (mod for EdenMods)
+========================================================
+
+AUTHOR
+- Perimeter (code, 3D models, descriptors, siren sound, documentation): Jacob Rasmussen.
+
+LICENSE
+- Perimeter: All rights reserved unless stated otherwise.
+
+THIRD-PARTY SOFTWARE
+- None bundled in this mod. It requires EdenMods (Eden Mod Loader 0.7.2+), which bundles
+  ASM 9.7.1 under the BSD-3-Clause license (see CREDITS-LICENSE.txt in the loader download).
+
+GAME CONTENT AND AFFILIATION
+- No Osaris Games files are included in this download. No game files are copied, modified or
+  redistributed. All models (fences, gates, checkpoint pieces) are new models made for this mod.
+  The siren sound (sounds/siren.ogg) is synthesized from scratch for this mod (no recordings or samples).
+- At runtime the mod only references the game's own textures and sounds that are already in
+  your installation.
+- Unofficial community mod for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games.
+- All game content and trademarks belong to Osaris Games.
