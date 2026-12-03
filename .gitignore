@@ -11,3 +11,4 @@ __pycache__/
 # Generated models and the packaged jar
 pkg/EdenMods/mods/perimeter/perimeter.jar
 pkg/EdenMods/mods/perimeter/data/models/
+node_modules/
