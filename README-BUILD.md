@@ -1,3 +1,7 @@
+Building Perimeter 0.6.2 (public 1.11 and Steam 1.11d beta).
+
+Use EdenModLoader 0.9.6 or newer as `LOADER_JAR`. Public sources are in `src/`; beta sources are in `beta/src/`.
+
 # Building Perimeter 0.6.2
 
 ## Requirements

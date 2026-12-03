@@ -1,0 +1,25 @@
+{
+  "id": "perimeter",
+  "name": "Perimeter (1.11d beta)",
+  "version": "0.6.2-1.11d",
+  "author": "Jacob Rasmussen",
+  "loaderApi": 2,
+  "minLoaderVersion": "0.7.2",
+  "description": "Fences and gates for outdoor bases: fence sections placed like conveyors (click start, click end) with automatic end and corner posts, nine fence types, seven gates and a large Checkpoint pack (ticket gates, turnstiles, scanners, airlock, vault and roller doors, boom barriers, bollards, road blocker, lights, cameras, sirens, radar, control panels, signs, military pieces, airport and office props), plus ladders, floor beams, extra fences and railings and large editable signs. In its own Perimeter tab of the build menu. Code in perimeter.jar (needs Eden Mod Loader 0.7.2+).",
+  "gameBuild": [
+    "4d5b6abbbc2ae7a9a9ae0f150735ffbf01d37e331d906f701e791110d801d976"
+  ],
+  "singleplayerOnly": true,
+  "entrypoint": "edenmod.mods.perimeter.PerimeterMod",
+  "data": {
+    "models": [
+      "data/models"
+    ],
+    "descriptors": [
+      "data/descriptors"
+    ],
+    "menu": [
+      "data/menu.json"
+    ]
+  }
+}

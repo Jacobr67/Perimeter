@@ -1,6 +1,6 @@
 PERIMETER 0.6.2 - fences, gates and checkpoints, a mod for the Eden Mod Loader (EdenMods)
 =========================================================================================
-Unofficial community addon, not affiliated with or supported by Osaris Games. Singleplayer only.
+Unofficial community project for Eden Crafters. Not affiliated with, endorsed by or supported by Osaris Games. Singleplayer only.
 Made for the game build installed on 2026-11-30 (v1.11). After a game update it stays off until
 it is updated.
 
@@ -11,10 +11,12 @@ REQUIREMENTS
 
 INSTALL
 1. Close the game.
-2. Unzip this zip to C:\ . It contains EdenMods\mods\perimeter, so the mod lands in
-   C:\EdenMods\mods\perimeter (nothing else is touched).
-3. Start the game from Steam. C:\EdenMods\logs\status.txt should list "Perimeter 0.6.2 ... OK".
-Uninstall: delete C:\EdenMods\mods\perimeter (placed pieces then show as "Missing item"; switching
+2. For the regular 1.11 game, copy the `perimeter` folder into C:\EdenMods\mods\ so it lands at
+   C:\EdenMods\mods\perimeter.
+3. For the Steam 1.11d beta, copy the beta `perimeter` folder into C:\EdenMods [BETA]\mods\.
+4. Start the game with EdenModLoader 0.9.6 or newer. C:\EdenMods\logs\status.txt (or the beta
+   folder's logs) should list "Perimeter 0.6.2 ... OK".
+Uninstall: delete the `perimeter` folder (placed pieces then show as "Missing item"; switching
 the mod OFF with F8 instead keeps them safe).
 
 WHERE
